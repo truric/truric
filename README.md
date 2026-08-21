@@ -28,9 +28,7 @@ I enjoy working on systems where backend engineering, distributed architecture, 
 
 A full-stack application that I designed and developed, with a Java backend and React frontend.
 
-**Live application:** [where2next.org](https:// where2next.org)
-
-**Repository:** [GitHub Repository](https://github.com/)
+**Live application:** [where2next.org](https://where-to-next.org)
 
 ### Tech Stack
 
@@ -39,23 +37,22 @@ A full-stack application that I designed and developed, with a Java backend and 
 * Java
 * Spring Boot
 * REST API
-* [Other relevant technologies]
 
 **Frontend**
 
 * React
-* [Other relevant technologies]
 
 **Infrastructure**
 
 * Docker
-* [Kubernetes / Cloud / CI/CD, if applicable]
+* NGiNX
+* Cloudflare
+* Resend
 
 **Data**
 
 * MySQL
-* [NoSQL database, if applicable]
-* Redis
+* Redis (cache)
 
 ### Highlights
 
@@ -68,7 +65,7 @@ A full-stack application that I designed and developed, with a Java backend and 
 * Deployed the application to [CLOUD / INFRASTRUCTURE]
 * [Add one or two particularly interesting technical challenges]
 
-> **Try the live application:** [YOUR-DOMAIN.COM](https://YOUR-DOMAIN.COM)
+> **Try the live application:** [YOUR-DOMAIN.COM](https://where-to-next.org)
 
 ---
 
