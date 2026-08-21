@@ -65,7 +65,7 @@ A full-stack application that I designed and developed, with a Java backend and 
 * Deployed the application to [CLOUD / INFRASTRUCTURE]
 * [Add one or two particularly interesting technical challenges]
 
-> **Try the live application:** [YOUR-DOMAIN.COM](https://where-to-next.org)
+> **Try the live application:** [where-to-next.org](https://where-to-next.org)
 
 ---
 
@@ -100,8 +100,6 @@ I'm particularly interested in:
 
 ## 📫 Let's Connect
 
-* 💼 LinkedIn: [Your LinkedIn]
-* 🌐 Portfolio: [Your Portfolio]
-* 📧 Email: [Your Email]
+* 💼 LinkedIn: [Your LinkedIn](https://www.linkedin.com/in/rparada101/?locale=en)
 
 Feel free to explore my repositories or get in touch to discuss software engineering, backend development, architecture or interesting technical projects.
